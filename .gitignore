@@ -1,0 +1,13 @@
+# Terraform local state and provider files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+*.pem
+*.ppk
+.terraform.tfstate.lock.info
