@@ -33,5 +33,5 @@ variable "instance_type" {
 variable "key_pair_name" {
   description = "Name of an existing EC2 key pair in us-west-1 (created separately in AWS)"
   type        = string
-  default     = "terraform-key"
+  default     = "terraform20-key"
 }
