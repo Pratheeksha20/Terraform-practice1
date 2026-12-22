@@ -54,7 +54,7 @@ resource "aws_iam_instance_profile" "ssm" {
 resource "aws_instance" "public" {
   ami                         = data.aws_ami.al2023.id
   instance_type               = var.instance_type
-  key_name                    = var.key_pair_name
+  key_name                    = "pratheepublic=key"
   subnet_id                   = aws_subnet.public.id
   vpc_security_group_ids      = [aws_security_group.instances.id]
   iam_instance_profile        = aws_iam_instance_profile.ssm.name
@@ -68,7 +68,7 @@ resource "aws_instance" "public" {
 resource "aws_instance" "private" {
   ami                         = data.aws_ami.al2023.id
   instance_type               = var.instance_type
-  key_name                    = var.key_pair_name
+  key_name                    = "pratheeprivate-key"
   subnet_id                   = aws_subnet.private.id
   vpc_security_group_ids      = [aws_security_group.instances.id]
   iam_instance_profile        = aws_iam_instance_profile.ssm.name
